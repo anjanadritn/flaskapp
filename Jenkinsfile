@@ -11,7 +11,7 @@ pipeline {
       }
     }
     stage('Test') {
-      steps { sh 'sleep 3; curl -f http://localhost:5001 | grep "Hello from Flask"' }
+      steps { sh 'sleep 3; curl -f http://localhost:5001 | grep "hello from Anjan love you"' }
     }
   }
 }
